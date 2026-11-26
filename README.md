@@ -1,9 +1,9 @@
-# Hatventures Community Crates
+# Hatventures Community Datapack
 
 Download the ``hvc.zip`` file from the latest release, and put it into your world's ``datapack`` folder, for example ``<world_name>/datapacks``.
 Then, on your Minecraft world / server, run the ``/datapack enable "file/hvc.zip"`` command.
 
-Current crates:
+## Current crates
 - Animal Crate
 ```
 minecraft:give @p chest[container_loot={loot_table:"hvc:animalcrate"},custom_name=[{"color":"#99501F","text":"A"},{"color":"#A26033","text":"n"},{"color":"#AC7048","text":"i"},{"color":"#B5805C","text":"m"},{"color":"#BE9070","text":"a"},{"color":"#C7A085","text":"l "},{"color":"#D1AF99","text":"C"},{"color":"#DABFAE","text":"r"},{"color":"#E3CFC2","text":"a"},{"color":"#ECDFD6","text":"t"},{"color":"#FFFFFF","text":"e"}],lore=[{"color":"dark_purple","text":"What is inside??"},{"color":"yellow","italic":false,"text":"Place the Crate"},{"color":"yellow","italic":false,"text":"and open it to"},{"color":"yellow","italic":false,"text":"reveal its content."}]] 1
@@ -53,6 +53,10 @@ minecraft:give @p chest[container_loot={loot_table:"hvc:smithingcrate"},custom_n
 minecraft:give @p trapped_chest[container_loot={loot_table:"hvc:toybox"},custom_name=[{"color":"#DA291C","text":"T"},{"color":"#E66313","text":"o"},{"color":"#F39D09","text":"y"},{"color":"#FFD700","text":"b"},{"color":"#FFE455","text":"o"},{"color":"#FFFFFF","text":"x"}],lore=[{"color":"red","text":"Time to play!"},{"color":"yellow","italic":false,"text":"Place the Crate"},{"color":"yellow","italic":false,"text":"and open it to"},{"color":"yellow","italic":false,"text":"reveal its content."}]] 1
 ```
 
+## Advancements
+
+The datapack includes a new page of custom advancements to add some fun in the world.
+
 ## Development
 
 To easily add to the loot tables, one easy way is to have the repo stored in your world's ``datapack`` folder, but it gets difficult to navigate to it when it's needed (since it will often be stored in your ``%appdata%\.minecraft\saves\world_name\datapacks``).
@@ -60,7 +64,7 @@ To easily add to the loot tables, one easy way is to have the repo stored in you
 One solution is to clone the repo in an easy to access directory (such as ``~/Documents``) and create a symbolic link between the repo's directory and your world's ``datapacks`` directory.
 
 ```
-git clone https://github.com/Snaptraks/HatventuresCrates.git
+git clone https://github.com/Snaptraks/HatventuresDatapack.git
 ```
 or simply download the .zip and extract it.
 
